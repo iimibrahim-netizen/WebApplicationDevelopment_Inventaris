@@ -1,0 +1,156 @@
+[
+  {
+    "id": 1,
+    "nama": "Laptop Dell Latitude",
+    "kategori": "Elektronik",
+    "jumlah_stok": 8,
+    "lokasi_gudang": "Gudang A"
+  },
+  {
+    "id": 2,
+    "nama": "Monitor Samsung 24 Inch",
+    "kategori": "Elektronik",
+    "jumlah_stok": 4,
+    "lokasi_gudang": "Gudang A"
+  },
+  {
+    "id": 3,
+    "nama": "Keyboard Logitech",
+    "kategori": "Aksesori Komputer",
+    "jumlah_stok": 12,
+    "lokasi_gudang": "Gudang B"
+  },
+  {
+    "id": 4,
+    "nama": "Mouse Wireless",
+    "kategori": "Aksesori Komputer",
+    "jumlah_stok": 0,
+    "lokasi_gudang": "Gudang B"
+  },
+  {
+    "id": 5,
+    "nama": "Kabel HDMI",
+    "kategori": "Kabel",
+    "jumlah_stok": 20,
+    "lokasi_gudang": "Gudang B"
+  },
+  {
+    "id": 6,
+    "nama": "Kabel LAN Cat 6",
+    "kategori": "Kabel",
+    "jumlah_stok": 3,
+    "lokasi_gudang": "Gudang B"
+  },
+  {
+    "id": 7,
+    "nama": "Router MikroTik",
+    "kategori": "Jaringan",
+    "jumlah_stok": 6,
+    "lokasi_gudang": "Gudang C"
+  },
+  {
+    "id": 8,
+    "nama": "Access Point TP-Link",
+    "kategori": "Jaringan",
+    "jumlah_stok": 2,
+    "lokasi_gudang": "Gudang C"
+  },
+  {
+    "id": 9,
+    "nama": "Switch 24 Port",
+    "kategori": "Jaringan",
+    "jumlah_stok": 0,
+    "lokasi_gudang": "Gudang C"
+  },
+  {
+    "id": 10,
+    "nama": "Printer Epson",
+    "kategori": "Peralatan Kantor",
+    "jumlah_stok": 7,
+    "lokasi_gudang": "Gudang A"
+  },
+  {
+    "id": 11,
+    "nama": "Tinta Printer Hitam",
+    "kategori": "Bahan Habis Pakai",
+    "jumlah_stok": 15,
+    "lokasi_gudang": "Gudang D"
+  },
+  {
+    "id": 12,
+    "nama": "Tinta Printer Warna",
+    "kategori": "Bahan Habis Pakai",
+    "jumlah_stok": 5,
+    "lokasi_gudang": "Gudang D"
+  },
+  {
+    "id": 13,
+    "nama": "Kertas A4",
+    "kategori": "Alat Tulis Kantor",
+    "jumlah_stok": 25,
+    "lokasi_gudang": "Gudang D"
+  },
+  {
+    "id": 14,
+    "nama": "Pulpen Hitam",
+    "kategori": "Alat Tulis Kantor",
+    "jumlah_stok": 30,
+    "lokasi_gudang": "Gudang D"
+  },
+  {
+    "id": 15,
+    "nama": "Stapler Besar",
+    "kategori": "Alat Tulis Kantor",
+    "jumlah_stok": 1,
+    "lokasi_gudang": "Gudang D"
+  },
+  {
+    "id": 16,
+    "nama": "Proyektor Epson",
+    "kategori": "Elektronik",
+    "jumlah_stok": 3,
+    "lokasi_gudang": "Gudang A"
+  },
+  {
+    "id": 17,
+    "nama": "Layar Proyektor",
+    "kategori": "Peralatan Presentasi",
+    "jumlah_stok": 7,
+    "lokasi_gudang": "Gudang A"
+  },
+  {
+    "id": 18,
+    "nama": "Kursi Kantor",
+    "kategori": "Furnitur",
+    "jumlah_stok": 10,
+    "lokasi_gudang": "Gudang E"
+  },
+  {
+    "id": 19,
+    "nama": "Meja Kerja",
+    "kategori": "Furnitur",
+    "jumlah_stok": 4,
+    "lokasi_gudang": "Gudang E"
+  },
+  {
+    "id": 20,
+    "nama": "Lemari Arsip",
+    "kategori": "Furnitur",
+    "jumlah_stok": 0,
+    "lokasi_gudang": "Gudang E"
+  },
+  {
+    "id": 21,
+    "nama": "string",
+    "kategori": "string",
+    "jumlah_stok": 0,
+    "lokasi_gudang": "string"
+  },
+  {
+    "id": 22,
+    "nama": "string",
+    "kategori": "string",
+    "jumlah_stok": 0,
+    "lokasi_gudang": "string"
+  }
+]
